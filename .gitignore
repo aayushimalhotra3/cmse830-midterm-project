@@ -1,3 +1,5 @@
 .DS_Store
 .ipynb_checkpoints/
 HW05_Midterm_Readiness_Check.ipynb
+__pycache__/
+*.pyc
